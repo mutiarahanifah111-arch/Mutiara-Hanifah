@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil - Personal Data</title>
+    <style>
+        /* Gaya Dasar */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fce4ec; 
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navigasi Biru */
+        .header-nav {
+            background-color: #3b4ba4;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        .brand { font-weight: bold; font-size: 18px; }
+
+        .header-nav nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s; /* Biar transisi warna halus */
+        }
+
+        /* Pas kursor diarahkan ke menu (Hover) */
+        .header-nav nav a:hover {
+            color: #ffff00 !important; /* Warna Kuning */
+        }
+
+        /* Pas menu diklik (Active) */
+        .header-nav nav a:active {
+            color: #00ff00 !important; /* Warna Hijau */
+        }
+
+        /* Kotak Putih Utama */
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        h1 { color: #1a237e; margin-bottom: 5px; }
+        .subtitle { color: #666; margin-bottom: 40px; display: block; }
+
+        /* Area Profil (Foto & Tabel) */
+        .profile-wrapper {
+            display: flex;
+            align-items: flex-start;
+            gap: 30px;
+            text-align: left;
+        }
+
+        .foto-frame { width: 35%; }
+
+        .foto-frame img {
+            width: 100%;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+            display: block;
+        }
+
+        .data-info { width: 65%; }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 16px;
+        }
+
+        td { padding: 10px 5px; vertical-align: top; }
+
+        /* Tombol Merah */
+        .btn-red {
+            display: inline-block;
+            background-color: #ff0000;
+            color: white !important;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        /* Agar tombol merah tidak ikut berubah kuning saat di-hover */
+        .btn-red:hover {
+            background-color: #cc0000;
+            color: white !important;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-nav">
+        <span class="brand">PERSONAL DATA</span>
+        <nav>
+            <a href="index.html">Home</a> 
+            <a href="hal2.html">Profil</a> 
+            <a href="hal3.html">Pendidikan</a> 
+            <a href="hal4.html">Hobi</a>  
+            <a href="hal5.html">Pengalaman</a>
+            <a href="hal6.html">Kontak</a>
+        </nav>
+    </div>
+
+    <div class="container">
+        <h1>Profil Saya</h1>
+        <span class="subtitle">Berikut adalah data diri lengkap saya.</span>
+
+        <div class="profile-wrapper">
+            <div class="foto-frame">
+                <img src="fotomutiara.jpeg" alt="Foto Mutiara">
+            </div>
+
+            <div class="data-info">
+                <table>
+                    <tr><td width="45%"><b>Nama Lengkap</b></td><td>: Mutiara Hanifah</td></tr>
+                    <tr><td><b>Tempat, Tgl Lahir</b></td><td>: 09 Februari 2007</td></tr>
+                    <tr><td><b>Jenis Kelamin</b></td><td>: Perempuan</td></tr>
+                    <tr><td><b>Agama</b></td><td>: Islam</td></tr>
+                    <tr><td><b>Status</b></td><td>: Mahasiswa</td></tr>
+                    <tr><td><b>Kewarganegaraan</b></td><td>: Indonesia</td></tr>
+                    <tr><td><b>No. HP</b></td><td>: 088212865581</td></tr>
+                    <tr><td><b>Email</b></td><td>: mutiarahanifah111@gmail.com</td></tr>
+                </table>
+
+                <a href="hal3.html" class="btn-red">Lanjut ke Pendidikan</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

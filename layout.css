@@ -1,0 +1,31 @@
+.header-nav {
+    background-color: #3b5998;
+    padding: 10px;
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+/* 1. Warna default menu (Tetap Putih) */
+.header-nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s; /* Tambahan biar halus pas berubah warna */
+}
+
+/* 2. INI YANG KAMU MAU: Warna pas kursor nempel (Hover) */
+.header-nav a:hover {
+    color: #ffff00 !important; /* Paksa jadi kuning */
+}
+
+/* 3. Warna pas diklik (Active) */
+.header-nav a:active {
+    color: #00ff00 !important; /* Paksa jadi hijau */
+}
+
+.foto-profil {
+    width: 80px;
+    height: auto;
+    border: 1px solid #ccc;
+}

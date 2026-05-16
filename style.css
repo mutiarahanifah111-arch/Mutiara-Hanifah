@@ -1,0 +1,53 @@
+/* 1. DASAR HALAMAN */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8c8dc; 
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    background-color: white;
+    width: 800px;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 5px;
+}
+
+/* 2. KODE PENGUBAH WARNA MENU */
+
+/* Warna awal: PUTIH (Hapus !important di sini agar hover bisa jalan) */
+a {
+    color: #ffffff; 
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+    transition: 0.3s; /* Biar perpindahan warnanya halus, nggak kaget */
+}
+
+/* PAS KURSOR NEMPEL: KUNING */
+a:hover {
+    color: #ffff00 !important; 
+}
+
+/* PAS DIKLIK: HIJAU */
+a:active {
+    color: #00ff00 !important; 
+}
+
+/* 3. TOMBOL MERAH DI BAWAH */
+.btn-red {
+    background-color: #ff0000;
+    color: white !important;
+    padding: 10px 20px; /* Ukurannya saya sesuaikan sedikit agar lebih rapi */
+    display: inline-block;
+    border-radius: 4px;
+    margin-top: 20px;
+    margin-left: 0; /* Menghindari margin-left dari selector 'a' di atas */
+}
+
+/* Biar tombol merah nggak ikut jadi kuning pas di-hover (opsional) */
+.btn-red:hover {
+    background-color: #cc0000;
+    color: white !important;
+}

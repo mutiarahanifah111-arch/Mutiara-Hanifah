@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Riwayat Pendidikan - Personal Data</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fce4ec; 
+            margin: 0;
+            padding: 0;
+        }
+
+        /* 1. NAVIGASI ATAS */
+        .navbar {
+            background-color: #3b4ba4;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar .brand { color: white; font-weight: bold; font-size: 18px; }
+        
+        .navbar nav a { 
+            color: white; 
+            text-decoration: none; 
+            margin-left: 20px; 
+            font-size: 14px; 
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        /* EFEK HOVER MENU ATAS (YANG LO MINTA) */
+        .navbar nav a:hover {
+            color: #ffff00 !important; /* Kuning pas kursor nempel */
+        }
+
+        .navbar nav a:active {
+            color: #00ff00 !important; /* Hijau pas diklik */
+        }
+
+        /* 2. AREA KONTEN */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 { color: #000; font-size: 28px; margin-bottom: 5px; text-align: left; }
+        .subtitle { font-style: italic; font-size: 13px; color: #333; margin-bottom: 30px; display: block; }
+
+        .edu-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .edu-item img {
+            width: 120px;
+            height: 80px;
+            border-radius: 5px;
+            margin-right: 20px;
+            object-fit: cover;
+            border: 1px solid #ddd;
+        }
+
+        /* LINK NAMA SEKOLAH */
+        .edu-info a {
+            color: #0000ee;
+            font-weight: bold;
+            text-decoration: underline;
+            font-size: 16px;
+            display: block;
+            transition: 0.2s;
+        }
+
+        /* Efek biar nama sekolah berubah warna pas disorot */
+        .edu-info a:hover {
+            color: #ff4081; 
+        }
+
+        .edu-info p { margin: 5px 0; font-size: 14px; color: #333; }
+
+        /* 3. TOMBOL LANJUT */
+        .footer-btn { text-align: right; margin-top: 20px; }
+        
+        .btn-red {
+            background-color: #ff0000;
+            color: white !important;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 3px;
+            font-size: 13px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .btn-red:hover {
+            background-color: #cc0000;
+            color: white !important;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="brand">PERSONAL DATA</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="hal2.html">Profil</a>
+            <a href="hal3.html">Pendidikan</a>
+            <a href="hal4.html">Hobi</a>
+            <a href="hal6.html">Pengalaman</a>
+            <a href="hal5.html">Kontak</a>
+        </nav>
+    </div>
+
+    <div class="container">
+        <h2>Riwayat Pendidikan</h2>
+        <span class="subtitle">*Klik nama sekolah untuk Info lebih lanjut</span>
+
+        <div class="edu-item">
+            <img src="fotosd.JPEG" alt="SD">
+            <div class="edu-info">
+                <a href="sd.html">SDN Cukanggalih 2</a>
+                <p>Tahun Lulus: 2019</p>
+            </div>
+        </div>
+
+        <div class="edu-item">
+            <img src="fotomts.JPG" alt="MTS">
+            <div class="edu-info">
+                <a href="mts.html">MTS Alhusna YPIHN Curug</a>
+                <p>Tahun Lulus: 2022</p>
+            </div>
+        </div>
+
+        <div class="edu-item">
+            <img src="fotosma.JPG" alt="SMA">
+            <div class="edu-info">
+                <a href="sma.html">SMAN 3 Kabupaten Tangerang</a>
+                <p>Tahun Lulus: 2025</p>
+            </div>
+        </div>
+
+        <div class="edu-item">
+            <img src="fotokuliah.JPG" alt="Univ">
+            <div class="edu-info">
+                <a href="kuliah.html">Universitas Gunadarma</a>
+                <p>Tahun Masuk: 2025</p>
+            </div>
+        </div>
+
+        <div class="footer-btn">
+            <a href="hal4.html" class="btn-red">Lanjut ke Hobi</a>
+        </div>
+    </div>
+
+</body>
+</html>

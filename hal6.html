@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Personal Data</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fce4ec; 
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column; 
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        header {
+            width: 100%;
+            background-color: #3f51b5;
+            color: white;
+            padding: 10px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header .logo {
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            margin-right: 20px;
+        }
+
+        nav ul li {
+            margin: 0 10px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav ul li a:hover {
+            color: #ffeb3b; 
+        }
+
+        .main-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-top: 60px; 
+            width: 100%;
+        }
+
+        .contact-container {
+            background-color: white;
+            border: 2px solid #3f51b5; 
+            border-radius: 15px;
+            padding: 30px;
+            width: 85%;
+            max-width: 450px;
+            text-align: center;
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #3f51b5;
+            margin-bottom: 25px;
+            border-bottom: 2px solid #3f51b5;
+            padding-bottom: 10px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #fff;
+            border: 1.5px solid #3f51b5;
+            border-radius: 10px;
+            margin: 15px 0;
+            padding: 15px;
+            text-decoration: none; 
+            color: #333;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            transform: scale(1.03);
+            background-color: #f0f2ff;
+        }
+
+        .contact-item span {
+            font-size: 1.1em;
+        }
+
+        .next-button {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            transition: background-color 0.3s;
+        }
+
+        .next-button:hover {
+            background-color: darkred;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Biru Atas -->
+    <header>
+        <div class="logo">PERSONAL DATA</div>
+        <nav>
+            <ul>
+           
+                <li><a href="index.html">Home</a></li>
+                <li><a href="hal2.html">Profil</a></li>
+                <li><a href="hal3.html">Pendidikan</a></li>
+                <li><a href="hal4.html">Hobi</a></li>
+                <li><a href="hal5.html">Pengalaman</a></li>
+                <li><a href="hal6.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <div class="contact-container">
+            <h2>Login Akun</h2>
+            
+            <a href="https://accounts.google.com" target="_blank" class="contact-item">
+                <span>📧 Masuk ke Gmail</span>
+            </a>
+
+            <a href="https://instagram.com" target="_blank" class="contact-item">
+                <span>📸 Masuk ke Instagram</span>
+            </a>
+
+            <a href="https://tiktok.com" target="_blank" class="contact-item">
+                <span>🎵 Masuk ke TikTok</span>
+            </a>
+        </div>
+        <a href="index.html" class="next-button">Klik Untuk Kembali ke Home</a>
+    </div>
+
+</body>
+</html>

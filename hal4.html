@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hobi - Personal Data</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fce4ec; 
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- BAGIAN NAVIGASI --- */
+        .navbar {
+            background-color: #3b4ba4;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar .brand { color: white; font-weight: bold; font-size: 18px; }
+        
+        .navbar nav a { 
+            color: white; 
+            text-decoration: none; 
+            margin-left: 20px; 
+            font-size: 14px; 
+            font-weight: bold; /* Gue tebelin dikit biar keliatan */
+            transition: 0.3s; /* Biar transisi warna halus */
+        }
+
+        /* INI EFEK HOVER KUNINGNYA */
+        .navbar nav a:hover { 
+            color: #ffff00 !important; 
+            text-decoration: none; /* Gue hapus underlinenya biar bersih kayak hal sebelumnya */
+        }
+
+        .navbar nav a:active {
+            color: #00ff00 !important; /* Warna Hijau pas diklik */
+        }
+
+        /* --- AREA KONTEN --- */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: #f8bbd0;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        h2 { color: #1a237e; font-size: 32px; margin-bottom: 30px; }
+
+        .hobi-box {
+            background-color: white;
+            border: 2px solid #3b4ba4;
+            border-radius: 20px;
+            padding: 30px;
+            width: 80%;
+            margin: 0 auto;
+            text-align: left;
+            box-shadow: 4px 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .hobi-box h3 {
+            color: #3b4ba4;
+            text-align: center;
+            border-bottom: 2px solid #3b4ba4;
+            padding-bottom: 10px;
+        }
+
+        .foto-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .foto-masakan {
+            width: 200px; 
+            height: 200px;
+            border: 3px solid #f8bbd0;
+            border-radius: 10px;
+            object-fit: cover; 
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .quote {
+            background-color: #f0f4ff;
+            border-left: 5px solid #3b4ba4;
+            padding: 10px;
+            margin: 15px 0;
+            font-style: italic;
+            font-weight: bold;
+            color: #1a237e;
+        }
+
+        /* --- TOMBOL MERAH --- */
+        .btn-merah {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: #ff0000; 
+            color: white !important; /* Biar teks tetep putih walau di-hover */
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: bold;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .btn-merah:hover {
+            background-color: #cc0000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="brand">PERSONAL DATA</div>
+        <nav>
+            <a href="index.html">Home</a> 
+            <a href="hal2.html">Profil</a> 
+            <a href="hal3.html">Pendidikan</a> 
+            <a href="hal4.html">Hobi</a>  
+            <a href="hal5.html">Pengalaman</a>
+            <a href="hal6.html">Kontak</a>
+        </nav>
+    </div>
+
+    <div class="container">
+        <h2>Tentang Hobi</h2>
+
+        <div class="hobi-box">
+            <h3>Cooking & Culinary</h3>
+            
+            <p>Aku memiliki hobi memasak sejak dari SMA, saat itu aku hanya gabut saja eh malah keterusan. Aku juga pernah membuat birthday cake untuk ulang tahun ku, aku juga iseng buat burger katsu versi roti item dan putih, chicken katsu dan masih banyak lagi masakan yang aku buat.</p>
+
+            <div class="foto-container">
+                <img src="foto1.JPEG" alt="Masakan 1" class="foto-masakan">
+                <img src="foto2.JPEG" alt="Masakan 2" class="foto-masakan">
+            </div>
+
+            <p>Dari hobi aku, aku pernah open po di sekolah yaitu chicken katsu dan burger katsu semua respon yang beli pun seneng. Mereka bilang:</p>
+
+            <div class="quote">
+                "ENAKKK BANGETTT CHICKEN KATSUNYA APALAGI SAMBEL GEPREKNYA"
+            </div>
+
+            <p>Seneng sekali jika masakan ku diterima di lidah yang beli.</p>
+        </div>
+
+        <a href="hal5.html" class="btn-merah">Selanjutnya ke pengalaman</a>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pengalaman - Personal Data</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* 1. NAVIGASI (Biar Konsisten Kuning) */
+        .header-nav {
+            background-color: #3b4ba4;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header-nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        /* Efek Hover Menu */
+        .header-nav a:hover {
+            color: #ffff00 !important;
+        }
+
+        /* 2. EFEK KOTAK BERGERAK (HOVER) */
+        .experience-container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            justify-content: center;
+            flex-wrap: wrap; 
+        }
+
+        .exp-column {
+            flex: 1;
+            min-width: 300px; 
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #3b5998;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: left;
+            /* KUNCI GERAKAN HALUS */
+            transition: all 0.4s ease; 
+        }
+
+        /* PAS KURSOR NEMPEL: Kotak naik & bayangan tebal */
+        .exp-column:hover {
+            transform: translateY(-15px); /* Naik ke atas */
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2); /* Bayangan melayang */
+            border-color: #ff69b4; /* Opsional: warna border berubah pink pas hover */
+        }
+
+        .exp-column h2 {
+            color: #3b5998;
+            border-bottom: 2px solid #ffc0cb;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+
+        .story-box {
+            background: #fff0f5;
+            padding: 10px;
+            border-left: 4px solid #ff69b4;
+            margin-top: 10px;
+            font-size: 14px;
+            color: #333;
+            border-radius: 5px;
+        }
+
+        details {
+            margin-top: 15px;
+            cursor: pointer;
+            background: #fdf0f5;
+            padding: 10px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        
+        details:hover {
+            background: #ffe4ed;
+        }
+
+        summary {
+            font-weight: bold;
+            color: darkred;
+            outline: none;
+        }
+
+        /* PERBAIKAN UKURAN FOTO DISINI */
+        .foto-hide {
+            display: none;
+            width: 100%;
+            max-width: 350px;       /* Membatasi agar foto tidak membesar memenuhi layar */
+            height: auto;           /* Memastikan tinggi foto proporsional (tidak gepeng) */
+            margin: 10px auto 0 auto; /* Memberikan jarak dan mengatur posisi foto di tengah-tengah */
+            border-radius: 8px;
+            border: 2px solid #3b5998;
+        }
+
+        .foto-hide:target {
+            display: block;         /* Berubah menjadi block agar efek margin auto (tengah) bekerja */
+        }
+
+        .link-foto {
+            display: inline-block;
+            color: #3b5998;
+            text-decoration: none;
+            background: #fff;
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 12px;
+            margin-right: 5px;
+            margin-bottom: 10px;
+            transition: 0.2s;
+        }
+        
+        .link-foto:hover {
+            background: #ffc0cb;
+            transform: scale(1.05);
+        }
+
+        /* 3. TOMBOL MERAH */
+        .btn-red {
+            display: inline-block;
+            padding: 10px 20px;
+            background: red;
+            color: white !important;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        
+        .btn-red:hover {
+            background: #cc0000;
+            transform: scale(1.1); 
+        }
+    </style>
+</head>
+<body>
+    <div class="header-nav">
+        <span style="color: white; font-weight: bold; margin-left: 20px;">PERSONAL DATA</span>
+        <nav>
+            <a href="index.html">Home</a> 
+            <a href="hal2.html">Profil</a> 
+            <a href="hal3.html">Pendidikan</a> 
+            <a href="hal4.html">Hobi</a>  
+            <a href="hal5.html">Pengalaman</a>
+            <a href="hal6.html">Kontak</a>
+        </nav>
+    </div>
+
+    <div class="container" style="background-color: #fce4ec; min-height: 100vh; padding-top: 30px; text-align: center;">
+        <h1 style="color: darkblue;">Riwayat Pengalaman</h1>
+        
+        <div class="experience-container">
+            <div class="exp-column">
+                <h2>Pengalaman Event</h2>
+                <ul>
+                    <li><b>Panitia Trikabta Islamic Fair</b> - Sie Dokumentasi (2023)</li>
+                    <li><b>Panitia Trikabta Islamic Fair</b> - Sie Konsumsi (2024)</li>
+                </ul>
+                <details>
+                    <summary>Klik untuk Lihat Dokumentasi Event 📸</summary>
+                    <div style="margin-top: 10px;">
+                        <a href="#img-event1" class="link-foto">Foto Event 1</a>
+                        <a href="#img-event2" class="link-foto">Foto Event 2</a>
+                        <img src="fotoevent1.JPEG" id="img-event1" class="foto-hide" alt="Event 1">
+                        <img src="fotoevent2.JPEG" id="img-event2" class="foto-hide" alt="Event 2">
+                    </div>
+                </details>
+            </div>
+
+            <div class="exp-column">
+                <h2>Beauty Class</h2>
+                <p><b>Beauty Class Bersama barenbliss</b> (2025)</p>
+                <div class="story-box">
+                    <p>Sumpah pengalaman ini seru bangettt! Aku belajar banyak teknik makeup, mulai dari cara pakai foundation yang benar sampai bikin eyeliner dan alis yang simetris...</p>
+                </div>
+                <details>
+                    <summary>Klik untuk Lihat Foto 📸</summary>
+                    <div style="margin-top: 10px;">
+                        <a href="#img-beauty" class="link-foto">Lihat Dokumentasi</a>
+                        <img src="fotobeautyclass.JPEG" id="img-beauty" class="foto-hide" alt="Beauty Class">
+                    </div>
+                </details>
+            </div>
+
+            <div class="exp-column">
+                <h2>Pengalaman Volunteer</h2>
+                <ul>
+                    <li><b>Volunteer Rumah Kencana</b> - Abk UMKM (2025)</li>
+                    <li><b>Volunteer Barmus</b> - Domyadhu Jombang (2025)</li>
+                </ul>
+                <details>
+                    <summary>Klik untuk Lihat Dokumentasi Volunteer 🤝</summary>
+                    <div style="margin-top: 5px;">
+                        <a href="#img-vol1" class="link-foto">Foto Volunteer 1</a>
+                        <a href="#img-vol2" class="link-foto">Foto Volunteer 2</a>
+                        <img src="fotovolunter1.JPEG" id="img-vol1" class="foto-hide" alt="Volunteer 1">
+                        <img src="fotovolunter2.JPEG" id="img-vol2" class="foto-hide" alt="Volunteer 2">
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <div style="margin-top: 10px;">
+            <a href="hal6.html" class="btn-red">Selanjutnya ke Kontak</a>
+        </div>
+    </div>
+</body>
+</html>
